@@ -20,7 +20,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     print("=" * 60)
     print("  账单合并工具 · 环境自检")
-    print("  作者 Elio_317 · https://github.com/Elio_317")
+    print("  作者 Elio_317、大肥鱼flash · https://github.com/Elio_317")
     print("=" * 60)
     print(f"  Python  {sys.version.split()[0]}")
     print(f"  解释器  {sys.executable}")

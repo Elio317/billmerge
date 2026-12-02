@@ -6,7 +6,7 @@
 
 这个小工具就是为这件事写的：**把一个文件夹里的多方账单合并成统一表格，自动按月拆分，顺手把该核对的地方都核对一遍。** 全程离线运行，账单不出本机。
 
-作者：**Elio_317** · GitHub：<https://github.com/Elio_317>
+作者：**Elio_317**、**大肥鱼flash** · GitHub：<https://github.com/Elio_317>
 
 ![界面预览](docs/screenshot.png)
 
