@@ -171,7 +171,7 @@ python -X utf8 billmerge.py --src "D:\账单" --out "D:\账单结果"
 - [openpyxl](https://openpyxl.readthedocs.io/)：读写 xlsx
 - [xlrd](https://xlrd.readthedocs.io/)：读取老式 xls
 - [PyMuPDF](https://pymupdf.readthedocs.io/)：解析 PDF 文本与表格位置
-- DeepSeek（昵称“大肥鱼flash”）：本项目的 AI 开发搭子，陪跑需求、改代码、核对数据
+- 大肥鱼flash：本许愿编程的老大，写代码、核对数据
 
 ---
 
