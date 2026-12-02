@@ -8,6 +8,8 @@
 
 作者：**Elio_317** · GitHub：<https://github.com/Elio_317>
 
+![界面预览](docs/screenshot.png)
+
 ---
 
 ## ✨ 它解决什么
@@ -151,6 +153,7 @@ python -X utf8 billmerge.py --src "D:\账单" --out "D:\账单结果"
 ├─ requirements.txt    依赖清单
 ├─ config.json         自动生成，记住上次选的目录（可删）
 ├─ 密码.txt            可选，放 PDF 密码，每行一个（不会被提交）
+├─ docs\screenshot.png 界面截图
 └─ README.md
 ```
 
