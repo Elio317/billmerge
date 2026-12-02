@@ -18,7 +18,7 @@
   python billmerge.py --src ... --out ...            # 指定输出目录
   python billmerge.py --src ... --password 123456    # 追加 PDF 密码候选
 
-作者  Elio_317、大肥鱼flash
+作者  Elio_317
 主页  https://github.com/Elio_317
 """
 
@@ -51,7 +51,7 @@ except ImportError:  # pragma: no cover
 # ----------------------------------------------------------------------------
 # 元信息
 # ----------------------------------------------------------------------------
-__author__ = "Elio_317、大肥鱼flash"
+__author__ = "Elio_317"
 __github__ = "https://github.com/Elio_317"
 VERSION = "1.0.0"
 

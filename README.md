@@ -8,7 +8,7 @@
 
 这个小工具就是为这件事写的：**把一个文件夹里的多方账单合并成统一表格，自动按月拆分，顺手把该核对的地方都核对一遍。** 全程离线运行，账单不出本机。
 
-作者：**Elio_317**、**大肥鱼flash** · GitHub：<https://github.com/Elio_317>
+作者：**Elio_317** · 开发伙伴：DeepSeek（我戏称为“大肥鱼flash”🤖，本项目的 AI 搭子） · GitHub：<https://github.com/Elio_317>
 
 ![界面预览](docs/screenshot.png)
 
@@ -162,13 +162,16 @@ python -X utf8 billmerge.py --src "D:\账单" --out "D:\账单结果"
 
 ## 📜 许可证
 
-本项目采用 [MIT](LICENSE) 协议，© 2026 Elio_317、大肥鱼flash。
+本项目采用 [MIT](LICENSE) 协议，© 2026 Elio_317。
+
+开发过程中 DeepSeek（昵称“大肥鱼flash”）帮了大忙；它不是版权人，但这声谢谢得说。
 
 ## 🙏 致谢
 
 - [openpyxl](https://openpyxl.readthedocs.io/)：读写 xlsx
 - [xlrd](https://xlrd.readthedocs.io/)：读取老式 xls
 - [PyMuPDF](https://pymupdf.readthedocs.io/)：解析 PDF 文本与表格位置
+- DeepSeek（昵称“大肥鱼flash”）：本项目的 AI 开发搭子，陪跑需求、改代码、核对数据
 
 ---
 

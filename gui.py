@@ -206,7 +206,7 @@ class App:
         # 底部
         foot = ttk.Frame(root)
         foot.pack(fill="x", padx=20, pady=(0, 12))
-        self.author = ttk.Label(foot, text=f"v{billmerge.VERSION} · 作者 Elio_317、大肥鱼flash · GitHub",
+        self.author = ttk.Label(foot, text=f"v{billmerge.VERSION} · 作者 Elio_317 · GitHub",
                                 style="Link.TLabel", cursor="hand2")
         self.author.pack(side="left")
         self.author.bind("<Button-1>", lambda _e: self.open_github())
@@ -432,7 +432,8 @@ class App:
 · 银行账单请确认是“交易明细”，不是对账单/汇总单。
 
 【关于】
-作者 Elio_317、大肥鱼flash · https://github.com/Elio_317
+作者 Elio_317 · https://github.com/Elio_317
+开发辅助 DeepSeek（大肥鱼flash）
 如果这个工具帮到了你，欢迎去 GitHub 点个 Star。
 """
         text.insert("1.0", content)
