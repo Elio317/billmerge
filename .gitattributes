@@ -1,0 +1,9 @@
+# 批处理必须保留 CRLF：cmd 解析 goto/标签依赖 CRLF 偏移
+*.bat -text
+*.cmd -text
+
+# 其余文本统一 LF（跨平台）
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
