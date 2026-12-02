@@ -1,5 +1,7 @@
 # 🧾 账单合并工具 · BillMerge
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 > 把微信、支付宝、银行卡的账单，合并成一本账。
 
 每到月底、年底，账单总是满天飞：微信导出一个 xlsx、支付宝导出一个 csv，建行是 xls，中行是加密 PDF，招行又是另一种 PDF……列名不一样、时间跨度互相重叠、同一个账户还导出过好几份。
@@ -154,8 +156,13 @@ python -X utf8 billmerge.py --src "D:\账单" --out "D:\账单结果"
 ├─ config.json         自动生成，记住上次选的目录（可删）
 ├─ 密码.txt            可选，放 PDF 密码，每行一个（不会被提交）
 ├─ docs\screenshot.png 界面截图
+├─ LICENSE             MIT 许可证
 └─ README.md
 ```
+
+## 📜 许可证
+
+本项目采用 [MIT](LICENSE) 协议，© 2026 Elio_317、大肥鱼flash。
 
 ## 🙏 致谢
 
